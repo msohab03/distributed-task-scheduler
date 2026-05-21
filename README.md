@@ -8,9 +8,7 @@ pools, gRPC job submission, PostgreSQL-backed persistence, exponential backoff
 retries, and dead-letter queues for failed jobs.
 
 ## Architecture
-Client → gRPC Server → Job Dispatcher → Worker Pool → PostgreSQL
-↓
-Dead-Letter Queue
+Client -> gRPC Server -> Job Dispatcher -> Worker Pool -> PostgreSQL -> Dead-Letter Queue
 
 ## Features
 
